@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 534" width="800" height="534">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f7a4d"/>
+      <stop offset="1" stop-color="#0e4630"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="534" fill="url(#bg)"/>
+  <!-- grow light -->
+  <rect x="270" y="60" width="260" height="22" rx="11" fill="#fff4b8"/>
+  <path d="M285 86 L220 250 H580 L515 86 Z" fill="#fff4b8" opacity="0.18"/>
+  <!-- plants -->
+  <g fill="#8be28b">
+    <path d="M330 300 C300 250 320 215 360 205 C370 245 360 280 330 300 Z"/>
+    <path d="M400 300 C370 235 395 185 400 165 C405 185 430 235 400 300 Z"/>
+    <path d="M470 300 C440 280 430 245 440 205 C480 215 500 250 470 300 Z"/>
+  </g>
+  <!-- tank -->
+  <path d="M250 300 H550 L530 400 Q528 410 518 410 H282 Q272 410 270 400 Z" fill="#e8f6ee"/>
+  <path d="M258 340 H542 L530 400 Q528 410 518 410 H282 Q272 410 270 400 Z" fill="#4fb3e8"/>
+  <text x="400" y="480" font-family="DejaVu Sans, Arial, sans-serif" font-size="72" font-weight="bold" fill="#ffffff" text-anchor="middle">LetPot</text>
+</svg>

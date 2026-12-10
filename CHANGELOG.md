@@ -12,6 +12,16 @@ the notes of the version's GitHub Release.
 
 ### Added
 
-- First version of the LetPot integration, created from the Gladys JavaScript template.
+- LetPot cloud connection (email and password, "Test the connection" button): each garden of the account is discovered as a device with its cloud connection state.
+- Scene triggers `garden_online` and `garden_offline`, scene action `refresh_gardens` and the `gardens_status` dashboard widget.
+- Descriptions and texts in English, French, German and Spanish.
+
+### Changed
+
+- The SDK `@gladysassistant/integration-sdk` is at its latest version (0.16.1), no upgrade needed.
+
+### Removed
+
+- The demonstration devices, weather provider, scenes and widget of the template.
 
 [Unreleased]: https://github.com/gboulvin/gladys-letpot/commits/main
