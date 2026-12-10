@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-10
+
 ### Added
 
 - LetPot cloud connection (email and password, "Test the connection" button): each garden of the account is discovered as a device with its cloud connection state.
@@ -24,4 +26,5 @@ the notes of the version's GitHub Release.
 
 - The demonstration devices, weather provider, scenes and widget of the template.
 
-[Unreleased]: https://github.com/gboulvin/gladys-letpot/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-letpot/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-letpot/releases/tag/v1.1.0
